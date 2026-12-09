@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+figures/_dbg.png
+workflow_presentasi/figures_output/
+.DS_Store
+Thumbs.db
